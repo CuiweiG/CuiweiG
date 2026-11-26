@@ -1,7 +1,7 @@
 ## Hi, I'm Cuiwei
 
-I write R packages for biostatistics and public health. My background is
-in mechanical engineering, and I am based in London.
+I am an R package developer based in London, writing statistical software
+for biostatistics and public health.
 
 The packages below cover pathogen genomics, single-cell exposure analysis,
 fairness of clinical prediction models and synthetic clinical data.

@@ -1,48 +1,68 @@
-## Hi, I'm Cuiwei
+<p align="center">
+  <a href="https://cuiweig.github.io/dimcontrast/"><img src="https://raw.githubusercontent.com/CuiweiG/dimcontrast/HEAD/man/figures/logo.png" height="104" alt="dimcontrast"></a>
+  <a href="https://cuiweig.github.io/clinicalfair/"><img src="https://raw.githubusercontent.com/CuiweiG/clinicalfair/HEAD/man/figures/logo.png" height="104" alt="clinicalfair"></a>
+  <a href="https://cuiweig.github.io/syntheticdata/"><img src="https://raw.githubusercontent.com/CuiweiG/syntheticdata/HEAD/man/figures/logo.png" height="104" alt="syntheticdata"></a>
+  <a href="https://cuiweig.github.io/lineagefreq/"><img src="https://raw.githubusercontent.com/CuiweiG/lineagefreq/HEAD/man/figures/logo.png" height="104" alt="lineagefreq"></a>
+  <a href="https://cuiweig.github.io/survinger/"><img src="https://raw.githubusercontent.com/CuiweiG/survinger/HEAD/man/figures/logo.png" height="104" alt="survinger"></a>
+  <a href="https://bioconductor.org/packages/WithinHostExperiment"><img src="https://raw.githubusercontent.com/CuiweiG/WithinHostExperiment/HEAD/man/figures/logo.png" height="104" alt="WithinHostExperiment"></a>
+  <a href="https://bioconductor.org/packages/exposomeSC"><img src="https://raw.githubusercontent.com/CuiweiG/exposomeSC/HEAD/man/figures/logo.png" height="104" alt="exposomeSC"></a>
+</p>
 
 I am an R package developer based in London, writing statistical software
-for biostatistics and public health.
-
-The packages below cover pathogen genomics, single-cell exposure analysis,
-fairness of clinical prediction models and synthetic clinical data.
+for biostatistics and public health. The packages below fall into three
+areas: clinical prediction, pathogen genomics and single-cell exposome
+studies. Four are on CRAN and two in Bioconductor; the newest,
+dimcontrast, is available from GitHub.
 
 [Website](https://cuiweig.github.io) · [ORCID](https://orcid.org/0009-0002-4896-0601) · [Mastodon](https://mastodon.social/@cuiweigao)
 
-### Bioconductor packages
+## Packages
 
-| Package | Status | Description |
-|---------|--------|-------------|
-| **[WithinHostExperiment](https://github.com/CuiweiG/WithinHostExperiment)** | [![Bioconductor release](https://img.shields.io/badge/Bioconductor-release-blue.svg)](https://bioconductor.org/packages/WithinHostExperiment) | Variant QC, diversity and transmission bottleneck workflows for within-host pathogen sequencing data. [Bioconductor page](https://bioconductor.org/packages/WithinHostExperiment) |
-| **[exposomeSC](https://github.com/CuiweiG/exposomeSC)** | [![Bioconductor devel](https://img.shields.io/badge/Bioconductor-devel-blue.svg)](https://bioconductor.org/packages/devel/bioc/html/exposomeSC.html) | Cell-type-resolved exposome-wide association (sc-ExWAS) for population single-cell RNA-seq. [Bioconductor page](https://bioconductor.org/packages/exposomeSC) |
+### Clinical prediction and data sharing
 
-### CRAN packages
+**[dimcontrast](https://github.com/CuiweiG/dimcontrast)**&ensp;[![Package checks](https://github.com/CuiweiG/dimcontrast/actions/workflows/check.yaml/badge.svg)](https://github.com/CuiweiG/dimcontrast/actions/workflows/check.yaml)\
+Decides from held-out losses whether a prediction rule should use fewer
+features, keep its current features or use more, with simultaneous
+confidence limits that are valid in finite samples.
+[Documentation](https://cuiweig.github.io/dimcontrast/)
 
-| Package | Status | Description |
-|---------|--------|-------------|
-| **[lineagefreq](https://github.com/CuiweiG/lineagefreq)** | [![CRAN](https://www.r-pkg.org/badges/version/lineagefreq)](https://CRAN.R-project.org/package=lineagefreq) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/lineagefreq)](https://CRAN.R-project.org/package=lineagefreq) | Pathogen lineage frequency dynamics, growth-advantage estimation and short-term forecasting from genomic surveillance counts. [docs](https://cuiweig.github.io/lineagefreq) |
-| **[survinger](https://github.com/CuiweiG/survinger)** | [![CRAN](https://www.r-pkg.org/badges/version/survinger)](https://CRAN.R-project.org/package=survinger) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/survinger)](https://CRAN.R-project.org/package=survinger) | Design-adjusted inference for pathogen lineage surveillance when sequencing rates are unequal. [docs](https://cuiweig.github.io/survinger) |
-| **[clinicalfair](https://github.com/CuiweiG/clinicalfair)** | [![CRAN](https://www.r-pkg.org/badges/version/clinicalfair)](https://CRAN.R-project.org/package=clinicalfair) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/clinicalfair)](https://CRAN.R-project.org/package=clinicalfair) | Group fairness metrics, ROC and calibration plots, and group-specific decision thresholds for binary clinical risk predictions. [docs](https://cuiweig.github.io/clinicalfair) |
-| **[syntheticdata](https://github.com/CuiweiG/syntheticdata)** | [![CRAN](https://www.r-pkg.org/badges/version/syntheticdata)](https://CRAN.R-project.org/package=syntheticdata) [![downloads](https://cranlogs.r-pkg.org/badges/grand-total/syntheticdata)](https://CRAN.R-project.org/package=syntheticdata) | Synthetic tabular data from a Gaussian copula or noisy bootstrap, with utility and privacy-risk metrics. [docs](https://cuiweig.github.io/syntheticdata) |
+**[clinicalfair](https://github.com/CuiweiG/clinicalfair)**&ensp;[![CRAN](https://www.r-pkg.org/badges/version/clinicalfair)](https://CRAN.R-project.org/package=clinicalfair)\
+Group fairness metrics, ROC and calibration plots, and group-specific
+decision thresholds for binary clinical risk predictions.
+[Documentation](https://cuiweig.github.io/clinicalfair/)
 
-### Portfolio
+**[syntheticdata](https://github.com/CuiweiG/syntheticdata)**&ensp;[![CRAN](https://www.r-pkg.org/badges/version/syntheticdata)](https://CRAN.R-project.org/package=syntheticdata)\
+Synthetic tabular data from a Gaussian copula or noisy bootstrap, with
+utility and privacy-risk metrics.
+[Documentation](https://cuiweig.github.io/syntheticdata/)
 
-Four worked analyses with the CRAN packages: variant forecasting,
-fairness auditing, surveillance design and synthetic-data release.
-[cuiweig.github.io/portfolio](https://cuiweig.github.io/portfolio) · [source](https://github.com/CuiweiG/portfolio)
+### Pathogen genomics and surveillance
 
-### Writing
+**[lineagefreq](https://github.com/CuiweiG/lineagefreq)**&ensp;[![CRAN](https://www.r-pkg.org/badges/version/lineagefreq)](https://CRAN.R-project.org/package=lineagefreq)\
+Lineage frequency dynamics, growth-advantage estimation and short-term
+forecasting from genomic surveillance counts.
+[Documentation](https://cuiweig.github.io/lineagefreq/)
 
-- [Introducing lineagefreq: Tracking Pathogen Variant Dynamics in R](https://cuiweig.github.io/posts/2026-04-17-introducing-lineagefreq/)
-- [Fair and Private Clinical Modeling in R: A Two-Package Workflow](https://cuiweig.github.io/posts/2026-04-19-fair-private-clinical-modeling/)
+**[survinger](https://github.com/CuiweiG/survinger)**&ensp;[![CRAN](https://www.r-pkg.org/badges/version/survinger)](https://CRAN.R-project.org/package=survinger)\
+Design-adjusted inference for pathogen lineage surveillance when
+sequencing rates are unequal.
+[Documentation](https://cuiweig.github.io/survinger/)
 
-More at [cuiweig.github.io](https://cuiweig.github.io).
+**[WithinHostExperiment](https://github.com/CuiweiG/WithinHostExperiment)**&ensp;[![Bioconductor release](https://img.shields.io/badge/Bioconductor-release-blue.svg)](https://bioconductor.org/packages/WithinHostExperiment)\
+Variant QC, diversity and transmission-bottleneck workflows for
+within-host pathogen sequencing data.
+[Bioconductor page](https://bioconductor.org/packages/WithinHostExperiment)
 
-### Community
+### Single-cell exposome studies
 
-- R Weekly: 10 merged pull requests to [rweekly/rweekly.org](https://github.com/rweekly/rweekly.org/pulls?q=is%3Apr+author%3ACuiweiG) (tutorials and package announcements)
-- Posit Community: [lineagefreq tutorial post](https://forum.posit.co/t/from-sequence-counts-to-variant-forecasts-a-lineagefreq-tutorial/211035)
+**[exposomeSC](https://github.com/CuiweiG/exposomeSC)**&ensp;[![Bioconductor devel](https://img.shields.io/badge/Bioconductor-devel-blue.svg)](https://bioconductor.org/packages/exposomeSC)\
+Cell-type-resolved exposome-wide association studies (sc-ExWAS) for
+population single-cell RNA-seq.
+[Bioconductor page](https://bioconductor.org/packages/exposomeSC)
 
-### Contact
+In R, `citation("<package>")` gives the reference for each package.
+
+## Contact
 
 Email [48gaocuiwei@gmail.com](mailto:48gaocuiwei@gmail.com). For anything about a
 package, please open an issue on its repository.
